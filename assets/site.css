@@ -166,6 +166,9 @@ ul{list-style:none}
   radial-gradient(ellipse 70% 60% at 50% 46%,rgba(30,6,11,0) 0%,rgba(30,6,11,.25) 60%,rgba(22,4,8,.62) 100%),
   linear-gradient(to bottom,rgba(22,4,8,.55),rgba(22,4,8,0) 16%),
   linear-gradient(to top,rgba(22,4,8,.55),rgba(22,4,8,0) 24%)}
+/* мягкий свет за Бри и затемнение краёв, когда сцена встала */
+.glow{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 30% 46% at 50% 44%,rgba(214,150,140,.13),rgba(214,150,140,0) 72%)}
+.dim{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:0;background:linear-gradient(90deg,rgba(22,4,8,.42),rgba(22,4,8,.08) 32%,rgba(22,4,8,0) 50%,rgba(22,4,8,.08) 68%,rgba(22,4,8,.42))}
 .obj{position:absolute;left:0;top:0;transform-origin:50% 100%;will-change:transform;pointer-events:none;user-select:none;-webkit-user-drag:none}
 .stage-in:not(.ready) .obj{visibility:hidden}
 div.obj img{display:block;width:100%}
@@ -220,6 +223,8 @@ div.obj img{display:block;width:100%}
 
 @media (orientation:portrait),(max-width:760px){
   .satin{background-image:url(satin-port.webp)}
+  .glow{background:radial-gradient(ellipse 52% 36% at 50% 62%,rgba(214,150,140,.12),rgba(214,150,140,0) 72%)}
+  .dim{background:linear-gradient(180deg,rgba(22,4,8,.34),rgba(22,4,8,0) 34%,rgba(22,4,8,0) 82%,rgba(22,4,8,.3))}
   .mast{top:13%}
   .mast-row{flex-direction:column;align-items:center;gap:0;font-size:min(25vw,15vh)}
   .copy-l{left:var(--pad);right:var(--pad);width:auto;top:calc(var(--hh) + 2.2vh)}

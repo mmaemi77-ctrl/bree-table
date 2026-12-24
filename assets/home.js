@@ -1,20 +1,16 @@
 (function(){
   var stage=document.getElementById('stage'); if(!stage) return;
   var inner=stage.querySelector('.stage-in'), hdr=document.querySelector('.hdr');
-  var w1=inner.querySelector('.w1'), w2=inner.querySelector('.w2'), mast=inner.querySelector('.mast'), sub=inner.querySelector('.mast-sub'), hint=inner.querySelector('.hint');
+  var dim=inner.querySelector('.dim'), w1=inner.querySelector('.w1'), w2=inner.querySelector('.w2'), mast=inner.querySelector('.mast'), sub=inner.querySelector('.mast-sub'), hint=inner.querySelector('.hint');
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches, fine=matchMedia('(pointer: fine)').matches;
   // [x %W, низ %H, ширина в U, поворот]; t — окно анимации по прокрутке; d — глубина для мышки
   var S={
-    star1:{d:.9,float:1,t:[.06,.5],L:{s:[37,44,5,0],e:[39,22,4,-10]},P:{s:[30,48,8,0],e:[14,46,7,-10]}},
-    cherries:{d:.9,float:1,t:[.07,.56],L:{s:[63,56,7,12],e:[59.5,26,7,-6]},P:{s:[70,52,12,12],e:[84,44,13,-8]}},
-    candelabra:{d:.45,t:[.10,.6],L:{s:[31,94,23,0],e:[17,101,30,-2]},P:{s:[20,84,28,0],e:[13,100,30,-2]}},
-    coupe:{d:.5,t:[.12,.62],L:{s:[67,93,10,0],e:[90,100,13.5,3]},P:{s:[74,84,13,0],e:[90,100,16,3]}},
-    bree:{d:.22,t:[.08,.6],L:{h:88,s:[50,184],e:[50,102]},P:{h:61,s:[50,160],e:[50,101]}},
+    candelabra:{d:.45,t:[.10,.6],L:{s:[31,94,23,0],e:[16,101,28,-2]},P:{s:[20,84,28,0],e:[11,100,28,-2]}},
+    coupe:{d:.5,t:[.12,.62],L:{s:[67,93,10,0],e:[89,101,13,3]},P:{s:[74,84,13,0],e:[91,101,14,3]}},
+    bree:{d:.22,t:[.08,.6],L:{h:91,s:[50,186],e:[50,102]},P:{h:61,s:[50,160],e:[50,101]}},
     cloche:{d:.35,t:[.03,.44],L:{s:[50,93,50,0],e:[50,-34,42,-10]},P:{s:[50,80,74,0],e:[50,-26,62,-10]}},
-    wine:{d:.85,t:[.10,.6],L:{s:[38.5,95,14,0],e:[32,103,15,-3]},P:{s:[30,86,20,0],e:[28,102,21,-3]}},
-    macatower:{d:.8,t:[.11,.62],L:{s:[74,95,18,0],e:[68.5,102,19,0]},P:{s:[78,86,22,0],e:[75,102,24,0]}},
-    tartslice:{d:1,t:[.13,.64],L:{s:[60,99,14,0],e:[80,104,18,6]},P:{s:[64,90,18,0],e:[59,106,20,6]}},
-    peony:{d:1.1,t:[.12,.63],L:{s:[24,93,14,0],e:[6,105,18,-12]},P:{s:[16,80,20,0],e:[40,107,20,-14]}}
+    wine:{d:.85,t:[.10,.6],L:{s:[38.5,95,14,0],e:[28,103,14,-3]},P:{s:[30,86,20,0],e:[24,104,19,-3]}},
+    macatower:{d:.8,t:[.11,.62],L:{s:[74,95,18,0],e:[77,102,18,0]},P:{s:[78,86,22,0],e:[81,103,22,0]}}
   };
   var objs=[].map.call(inner.querySelectorAll('[data-k]'),function(el){return {el:el,k:el.dataset.k,a:parseFloat(el.dataset.a),sp:S[el.dataset.k],ph:Math.random()*6.28}});
   var W,H,land,U,top0,range,p=reduce?1:0,mx=0,my=0,tmx=0,tmy=0,first=true;
@@ -26,7 +22,7 @@
     top0=stage.getBoundingClientRect().top+window.scrollY;range=Math.max(1,stage.offsetHeight-H);
     // на телефоне Бри встаёт ниже текста и кнопки: если экран короткий, она и стол уменьшаются
     var bh=S.bree[land?'L':'P'].h*H/100;
-    if(!land){var room=(H*S.bree.P.e[1]/100-(copyL.offsetTop+copyL.offsetHeight)-14)/.975;if(room<bh){U*=Math.max(.6,room/bh);bh=Math.max(room,H*.3);}}
+    if(!land){var room=(H*S.bree.P.e[1]/100-(copyL.offsetTop+copyL.offsetHeight)-14)/.975,nb=Math.min(room,H*.72);if(nb<bh)U*=Math.max(.6,nb/bh);bh=Math.max(nb,H*.3);}
     objs.forEach(function(o){var sp=o.sp[land?'L':'P'];var w=o.k==='bree'?bh*o.a:sp.e[2]*U;o.w=w;o.h=w/o.a;o.el.style.width=w+'px';if(o.el.tagName==='DIV'){o.el.style.height=o.h+'px';o.el.style.fontSize=(w/100)+'px';}});
   }
   function frame(now){
@@ -48,6 +44,7 @@
       w2.style.transform='translate3d('+(tm*.55*W+mx*9).toFixed(1)+'px,'+(my*6).toFixed(1)+'px,0)';
       mast.style.opacity=(1-tm*1.15).toFixed(3); sub.style.opacity=(1-clamp(p/.14)).toFixed(3);
       hint.style.opacity=(1-clamp(p/.06)).toFixed(3); hint.style.visibility=p>.06?'hidden':'visible';
+      dim.style.opacity=ease(clamp((p-.3)/.35)).toFixed(3);
       inner.classList.toggle('show1',p>.58); inner.classList.toggle('show2',p>.66);
       if(first){inner.classList.add('ready');first=false;}
     }
