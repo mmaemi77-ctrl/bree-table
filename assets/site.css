@@ -405,8 +405,10 @@ div.obj img{display:block;width:100%}
 .fin .glow{z-index:1;background:radial-gradient(ellipse 40% 50% at 50% 50%,rgba(214,150,140,.12),rgba(214,150,140,0) 72%)}
 .fin .veil{z-index:1;background:radial-gradient(ellipse 75% 70% at 50% 50%,rgba(30,6,11,.05),rgba(22,4,8,.6))}
 .fin-t{position:relative;z-index:3;padding-block:clamp(80px,14vh,140px)}
-.fin h2{font-size:clamp(40px,5vw,78px);line-height:1;max-width:12em;margin:0 auto;text-shadow:0 4px 30px rgba(20,4,8,.4)}
+.fin h2{font-size:clamp(34px,5vw,78px);line-height:1.02;max-width:none;margin:0 auto;text-shadow:0 4px 30px rgba(20,4,8,.4)}
 .fin h2 em{color:#E3CDB6}
+.fin h2 .fl{display:block;white-space:nowrap}
+.fin h2 em.fl{margin-top:.06em}
 .fin p{max-width:30em;margin:24px auto 0;font-size:clamp(15px,1.2vw,17px);line-height:1.7;color:rgba(245,239,230,.84)}
 .fin .btn{margin-top:32px}
 .fin-o{position:absolute;z-index:2;bottom:-4%;pointer-events:none;opacity:.8}
