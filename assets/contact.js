@@ -42,9 +42,8 @@
     document.getElementById('d-name').textContent=E.name.value.trim();
     document.getElementById('d-svc').textContent='Формат: «'+sel.options[sel.selectedIndex].text.replace(/-/g,'\u2011')+'»'+(E.guests.value?', гостей: '+E.guests.value:'')+'.';
     f.hidden=true;done.hidden=false;
-    var pl=done.querySelector('.ct-pline');
-    if(pl){[].forEach.call(pl.querySelectorAll('path'),function(p,i){p.style.setProperty('--l',Math.ceil(p.getTotalLength()));p.style.setProperty('--d',(i*.05).toFixed(2)+'s')});
-      pl.classList.remove('drawn');void pl.getBoundingClientRect();requestAnimationFrame(function(){pl.classList.add('drawn')})}
+    var pe=done.querySelector('.ct-peony');
+    if(pe){pe.classList.remove('bloom');void pe.getBoundingClientRect();requestAnimationFrame(function(){requestAnimationFrame(function(){pe.classList.add('bloom')})})}
     done.focus({preventScroll:true});
     var r=done.getBoundingClientRect();if(r.top<70||r.top>innerHeight*.6)scrollTo({top:scrollY+r.top-100,behavior:'smooth'});
   });
