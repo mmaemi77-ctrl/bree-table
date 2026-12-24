@@ -41,8 +41,8 @@
     <div class="ct-f" id="zayavka">
       <form class="rq" id="rq" novalidate>
         <div class="f-row">
-          <div class="fld"><label for="f-name">Как к вам обращаться</label><input id="f-name" name="name" type="text" autocomplete="name" placeholder="Например, Сьюзан" required><small class="f-msg" id="m-name"></small></div>
-          <div class="fld"><label for="f-contact">Телефон или email</label><input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" placeholder="+1 203 … или почта" required><small class="f-msg" id="m-contact"></small></div>
+          <div class="fld"><label for="f-name">Как к вам обращаться</label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="40" placeholder="Например, Сьюзан" required><small class="f-msg" id="m-name"></small></div>
+          <div class="fld"><label for="f-contact">Телефон или email</label><input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" maxlength="60" placeholder="+1 203 … или почта" required><small class="f-msg" id="m-contact"></small></div>
         </div>
         <div class="fld fld-svc">
           <label for="f-service">Формат мероприятия</label>
@@ -52,9 +52,9 @@
         </div>
         <div class="f-row">
           <div class="fld"><label for="f-date">Дата</label><input id="f-date" name="date" type="date"><small class="f-msg" id="m-date"></small></div>
-          <div class="fld"><label for="f-guests">Сколько будет гостей</label><input id="f-guests" name="guests" type="number" inputmode="numeric" min="6" max="20" placeholder="от 6 до 20"><small class="f-msg" id="m-guests"></small></div>
+          <div class="fld"><label for="f-guests">Сколько будет гостей</label><input id="f-guests" name="guests" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="от 6 до 20"><small class="f-msg" id="m-guests"></small></div>
         </div>
-        <div class="fld"><label for="f-wish">Повод и пожелания</label><textarea id="f-wish" name="wish" rows="3" placeholder="Годовщина, любимые блюда, аллергии гостей…"></textarea></div>
+        <div class="fld"><label for="f-wish">Повод и пожелания</label><textarea id="f-wish" name="wish" rows="3" maxlength="600" placeholder="Годовщина, любимые блюда, аллергии гостей…"></textarea></div>
         <div class="f-foot">
           <button class="btn btn-wine" type="submit">Отправить заявку <svg class="arr" viewBox="0 0 22 9" aria-hidden="true"><path d="M0 4.5h20.5M17 1l3.5 3.5L17 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
           <p class="f-sum" id="f-sum" role="alert"></p>
