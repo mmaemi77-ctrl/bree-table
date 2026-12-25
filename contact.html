@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Заявка · Bree’s Table</title>
-<meta name="description" content="Заявка в Bree’s Table: расскажите о своём вечере, и Бри поможет его устроить. Концепт-проект.">
+<title>Контакты · Bree’s Table</title>
+<meta name="description" content="Контакты Bree’s Table: заявка на частный ужин, семейное торжество или приём на 6–20 гостей в Fairfield County, Connecticut. Концепт-проект.">
 <meta name="claude:search" content="Bree's Table, концепт сайта персонального гастрономического сервиса Бри ван де Камп: частные ужины, сервировка, приёмы">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,41 +25,94 @@
   <a class="btn btn-wine" href="contact.html">Обсудить мероприятие <svg class="arr" viewBox="0 0 22 9" aria-hidden="true"><path d="M0 4.5h20.5M17 1l3.5 3.5L17 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
   <p class="mnote">Коннектикут · ужины на 6–20 гостей</p>
 </div>
-<main class="ctp">
-<section class="ct">
-  <div class="wrap ct-g">
-    <div class="ct-t">
-      <p class="eyebrow">Заявка · Коннектикут</p>
-      <h1>Расскажите о своём <em>вечере</em></h1>
-      <p class="lead">Заполните несколько полей, и Бри позвонит вам сама: узнает повод, гостей и то, каким вы видите этот вечер.</p>
+<main class="cn">
+<section class="cn-hero" aria-labelledby="cn-h">
+  <div class="wrap cn-hero-g">
+    <div class="cn-hero-t">
+      <p class="eyebrow rv">Контакты · Connecticut</p>
+      <h1 id="cn-h" class="rv" style="--d:.08s">Давайте спланируем <em>ваш особенный вечер</em></h1>
+      <p class="lead rv" style="--d:.16s">Расскажите мне о вашем событии. Я лично помогу продумать меню, атмосферу и детали, чтобы вы могли наслаждаться вечером вместе с гостями.</p>
+      <ul class="cn-facts rv" style="--d:.24s">
+        <li><span class="cn-ic"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="9.5"/><circle cx="16" cy="16" r="6"/><path d="M4 9v6.5a2 2 0 0 0 2 2V25M4 9v5M6 9v5M8 9v6.5a2 2 0 0 1-2 2M28 9c-2 1.2-2.6 4-2.6 6.6h2.6V25"/></svg></span><div><b>Частные мероприятия на 6⁠–⁠20 гостей</b><span>Ужин дома, праздник в саду или приём для близких</span></div></li>
+        <li><span class="cn-ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28s-8.5-8.2-8.5-14.4a8.5 8.5 0 0 1 17 0C24.5 19.8 16 28 16 28z"/><circle cx="16" cy="13.6" r="3.2"/></svg></span><div><b>Connecticut, Fairfield County</b><span class="cn-towns">Greenwich <i aria-hidden="true">·</i> Westport <i aria-hidden="true">·</i> New Canaan <i aria-hidden="true">·</i> Darien</span></div></li>
+        <li><span class="cn-ic"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="7" cy="24" r="2.6"/><circle cx="25" cy="8" r="2.6"/><path d="M9.6 24H20a4 4 0 0 0 0-8h-8a4 4 0 0 1 0-8h10.4" stroke-dasharray="2.2 2.6"/></svg></span><div><b>Другие районы</b><span>можно обсудить индивидуально</span></div></li>
+      </ul>
+      <a class="btn btn-wine cn-jump rv" style="--d:.32s" href="#zayavka">Оставить заявку <svg class="arr arr-d" viewBox="0 0 9 22" aria-hidden="true"><path d="M4.5 0v20.5M1 17l3.5 3.5L8 17" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
     </div>
-    <div class="ct-n">
-      <p class="ct-k">Что будет после заявки</p>
-      <ol class="ct-next"><li><span>01</span><div><b>Звонок Бри</b><p>Бри звонит сама, чтобы познакомиться и узнать повод.</p></div></li><li><span>02</span><div><b>Идея вечера</b><p>Она присылает меню и набросок стола, и вы правите их вместе.</p></div></li><li><span>03</span><div><b>Подготовка</b><p>Когда всё утверждено, команда берёт вечер на себя, а вы приглашаете гостей.</p></div></li></ol>
-      <p class="ct-note">Bree’s Table — концепт-проект по мотивам сериала. Форма проверяет поля, но заявки никуда не отправляет.</p>
-    </div>
-    <div class="ct-f" id="zayavka">
-      <form class="rq" id="rq" novalidate>
-        <div class="f-row">
-          <div class="fld"><label for="f-name">Как к вам обращаться</label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="40" placeholder="Например, Сьюзан" required><small class="f-msg" id="m-name"></small></div>
-          <div class="fld"><label for="f-contact">Телефон или email</label><input id="f-contact" name="contact" type="text" autocomplete="email" inputmode="email" maxlength="60" placeholder="+1 203 … или почта" required><small class="f-msg" id="m-contact"></small></div>
-        </div>
-        <div class="fld fld-svc">
-          <label for="f-service">Формат мероприятия</label>
-          <div class="sel"><select id="f-service" name="service" autocomplete="off" required><option value="">Выберите формат</option><option value="private-dinner">Частные ужины</option><option value="chef">Персональный шеф-повар</option><option value="family">Семейные торжества</option><option value="reception">Приёмы и особенные встречи</option><option value="table-setting">Искусство сервировки</option></select><svg class="chev" viewBox="0 0 14 8" aria-hidden="true"><path d="M1 1l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></div>
-          <p class="f-pre" id="f-pre" hidden><svg viewBox="0 0 14 11" aria-hidden="true"><path d="M1 5.5l4 4L13 1" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Выбрано на странице «Услуги». Можно поменять.</span></p>
-          <small class="f-msg" id="m-service"></small>
-        </div>
-        <div class="f-row">
-          <div class="fld"><label for="f-date">Дата</label><input id="f-date" name="date" type="date"><small class="f-msg" id="m-date"></small></div>
-          <div class="fld"><label for="f-guests">Сколько будет гостей</label><input id="f-guests" name="guests" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="от 6 до 20"><small class="f-msg" id="m-guests"></small></div>
-        </div>
-        <div class="fld"><label for="f-wish">Повод и пожелания</label><textarea id="f-wish" name="wish" rows="3" maxlength="600" placeholder="Годовщина, любимые блюда, аллергии гостей…"></textarea></div>
-        <div class="f-foot">
-          <button class="btn btn-wine" type="submit">Отправить заявку <svg class="arr" viewBox="0 0 22 9" aria-hidden="true"><path d="M0 4.5h20.5M17 1l3.5 3.5L17 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
-          <p class="f-sum" id="f-sum" role="alert"></p>
-        </div>
+    <figure class="cn-fig">
+      <div class="arch"><img src="assets/c/hero.webp" width="720" height="900" alt="Бри ван де Камп в красном платье разливает кофе гостям за столом с розами" fetchpriority="high" decoding="async"></div>
+      <div class="arch-line" aria-hidden="true"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="cn-main" id="zayavka" aria-label="Заявка">
+  <div class="wrap cn-main-g">
+    <aside class="cn-note">
+      <figure class="cn-oval"><img src="assets/c/note.webp" width="300" height="375" alt="Бри разговаривает по телефону" loading="lazy" decoding="async"></figure>
+      <blockquote><p>Каждый особенный вечер начинается с разговора. Буду рада узнать, что вы задумали.</p><footer><span class="cn-sig">Бри</span><span class="cn-sig-n">Бри ван де Камп</span></footer></blockquote>
+    </aside>
+
+    <div class="cn-card" id="cn-card">
+      <ol class="cn-prog" aria-label="Шаги заявки">
+        <li class="on" data-p="1" aria-current="step"><span class="n">01</span><span class="t">Знакомство</span></li>
+        <li data-p="2"><span class="n">02</span><span class="t">Детали</span></li>
+      </ol>
+      <form class="rq cn-form" id="rq" novalidate data-endpoint="" data-access-key="">
+        <fieldset class="cn-step" data-step="1">
+          <legend class="cn-leg" tabindex="-1"><span class="cn-vh">Шаг 1 из 2: </span>Знакомство</legend>
+          <div class="fld"><label for="f-name">Имя и фамилия<span class="req" aria-hidden="true">*</span></label><input id="f-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Например, Сьюзан Майер" required aria-required="true"><small class="f-msg" id="m-name"></small></div>
+          <fieldset class="cn-reach" id="g-reach" aria-describedby="h-reach">
+            <legend class="cn-reach-l">Как с вами связаться<span class="req" aria-hidden="true">*</span></legend>
+            <p class="cn-hint" id="h-reach">Достаточно одного из двух</p>
+            <div class="f-row">
+              <div class="fld"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="22" placeholder="+1 203 555 0123"><small class="f-msg" id="m-phone"></small></div>
+              <div class="fld"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="80" placeholder="name@example.com"><small class="f-msg" id="m-email"></small></div>
+            </div>
+            <small class="f-msg" id="m-reach"></small>
+          </fieldset>
+          <div class="fld fld-svc">
+            <label for="f-service">Формат мероприятия<span class="req" aria-hidden="true">*</span></label>
+            <div class="sel"><select id="f-service" name="service" autocomplete="off" required aria-required="true"><option value="">Выберите формат</option><option value="private-dinner">Частный ужин</option><option value="chef">Персональный шеф‑повар</option><option value="family">Семейное торжество</option><option value="reception">Приём или особенная встреча</option><option value="table-setting">Искусство сервировки</option><option value="undecided">Пока не определились</option></select><svg class="chev" viewBox="0 0 14 8" aria-hidden="true"><path d="M1 1l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></div>
+            <p class="f-pre" id="f-pre" hidden><svg viewBox="0 0 14 11" aria-hidden="true"><path d="M1 5.5l4 4L13 1" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Выбрано на странице «Услуги». Можно поменять.</span></p>
+            <small class="f-msg" id="m-service"></small>
+          </div>
+          <div class="f-foot">
+            <button class="btn btn-wine" type="button" id="b-next">Далее: детали <svg class="arr" viewBox="0 0 22 9" aria-hidden="true"><path d="M0 4.5h20.5M17 1l3.5 3.5L17 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+            <p class="cn-req-n"><span class="req" aria-hidden="true">*</span> обязательные поля</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="cn-step" data-step="2">
+          <legend class="cn-leg" tabindex="-1"><span class="cn-vh">Шаг 2 из 2: </span>Детали</legend>
+          <div class="cn-recap"><p id="cn-recap"></p><button type="button" class="cn-edit" id="b-edit">Изменить</button></div>
+          <p class="cn-hint cn-hint-top">Если что-то пока неизвестно, оставьте поле пустым, обсудим при разговоре.</p>
+          <div class="f-row">
+            <div class="fld"><label for="f-date">Предполагаемая дата</label><input id="f-date" name="date" type="date"><small class="f-msg" id="m-date"></small></div>
+            <div class="fld"><label for="f-guests">Количество гостей</label>
+              <div class="cn-num"><button type="button" class="cn-nb" data-d="-1" aria-label="Меньше гостей" aria-controls="f-guests"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10" stroke="currentColor" stroke-width="1.3"/></svg></button><input id="f-guests" name="guests" type="text" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="6–20"><button type="button" class="cn-nb" data-d="1" aria-label="Больше гостей" aria-controls="f-guests"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7h10M7 2v10" stroke="currentColor" stroke-width="1.3"/></svg></button></div>
+              <small class="f-msg" id="m-guests"></small></div>
+          </div>
+          <div class="fld"><label for="f-place">Место проведения</label><input id="f-place" name="place" type="text" maxlength="120" list="l-place" autocomplete="off" placeholder="Город и где: дома, в саду, на площадке"><datalist id="l-place"><option value="Greenwich"></option><option value="Westport"></option><option value="New Canaan"></option><option value="Darien"></option><option value="Fairfield County, другой город"></option></datalist></div>
+          <div class="fld"><label for="f-food">Предпочтения по кухне и ограничения в питании</label><textarea id="f-food" name="food" rows="2" maxlength="600" placeholder="Любимые блюда, аллергии, вегетарианцы среди гостей…"></textarea></div>
+          <div class="fld"><label for="f-wish">Пожелания и комментарии</label><textarea id="f-wish" name="wish" rows="3" maxlength="1000" placeholder="Повод, настроение вечера, всё, что важно знать"></textarea></div>
+          <div class="cn-ok">
+            <label class="cn-check" for="f-consent"><input id="f-consent" name="consent" type="checkbox" value="да" required aria-required="true"><span class="box" aria-hidden="true"><svg viewBox="0 0 14 11" aria-hidden="true"><path d="M1 5.5l4 4L13 1" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span><span class="txt">Соглашаюсь на обработку моих персональных данных, чтобы со мной связались по этой заявке<span class="req" aria-hidden="true">*</span></span></label>
+            <details class="cn-why"><summary>Что это значит</summary><p>Имя, контакты и детали мероприятия нужны только для ответа на заявку. Их получит Бри через сервис приёма заявок, для рассылок они не используются.</p></details>
+            <small class="f-msg" id="m-consent"></small>
+          </div>
+          <div class="cn-hp" aria-hidden="true"><label for="f-hp">Не заполняйте это поле</label><input id="f-hp" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+          <p class="cn-demo" id="cn-demo" hidden><b>Демо-режим.</b> Сервис приёма заявок ещё не подключён, поэтому форма проверит поля, но ничего не отправит.</p>
+          <div class="cn-err" id="cn-err" role="alert" hidden><p class="cn-err-h">Заявка не отправилась</p><p class="cn-err-t" id="cn-err-t"></p><button type="button" class="cn-edit" id="b-retry">Отправить ещё раз</button></div>
+          <div class="f-foot">
+            <button class="btn btn-line cn-back" type="button" id="b-back"><svg class="arr arr-l" viewBox="0 0 22 9" aria-hidden="true"><path d="M22 4.5H1.5M5 1L1.5 4.5 5 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg> Назад</button>
+            <button class="btn btn-wine cn-send" type="submit" id="b-send"><span class="cn-spin" aria-hidden="true"></span><span class="lbl">Отправить заявку</span> <svg class="arr" viewBox="0 0 22 9" aria-hidden="true"><path d="M0 4.5h20.5M17 1l3.5 3.5L17 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></button>
+          </div>
+          <p class="cn-status" id="cn-status" role="status" aria-live="polite"></p>
+          <noscript><p class="cn-demo">Форма работает с включённым JavaScript. Включите его в настройках браузера, и заявку можно будет отправить.</p></noscript>
+        </fieldset>
       </form>
+
       <div class="rq-done" id="rq-done" hidden tabindex="-1">
         <svg class="ct-peony" aria-hidden="true" focusable="false" viewBox="0 0 300 420"><defs>
 <linearGradient id="pg1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#C38A8B"/><stop offset=".55" stop-color="#E2C3BE"/><stop offset="1" stop-color="#F0DDD7"/></linearGradient>
@@ -69,11 +122,41 @@
 <radialGradient id="pgc" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#8E4B53"/><stop offset=".7" stop-color="#B9797C"/><stop offset="1" stop-color="#D8AFAB"/></radialGradient>
 <linearGradient id="pgl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#6F6D55"/><stop offset="1" stop-color="#A3A086"/></linearGradient>
 </defs><path class="stem" pathLength="100" d="M150 214C147 262 149 300 154 338C158 372 160 396 159 418"/><g transform="translate(152 318) rotate(-58)"><g class="lf" style="--t:.55s"><path class="lff" d="M0 0C27.6 -16.6 28.5 -64.4 0 -92C-28.5 -64.4 -27.6 -16.6 0 0Z"/><path class="lfv" d="M0 -3.7Q2.3 -46 0 -86.5"/></g></g><g transform="translate(157 362) rotate(52)"><g class="lf" style="--t:.75s"><path class="lff" d="M0 0C24 -14 24.8 -54.6 0 -78C-24.8 -54.6 -24 -14 0 0Z"/><path class="lfv" d="M0 -3.1Q2 -39 0 -73.3"/></g></g><g transform="translate(150 214)"><g class="sw"><g class="hd"><g transform="translate(0 -44)"><g class="ly-back"><g transform="translate(-6 0) rotate(-97.1)"><g class="p" style="--a:-97.1;--t:1.15s"><path class="pf" fill="url(#pg1)" d="M0 0C-43.5 -15.3 -62.8 -59.6 -40.9 -90.2Q-26.8 -106 -10.9 -100Q1.7 -110.9 13.4 -104.7Q30.2 -111.7 40.4 -98.7C60.3 -65.7 44.7 -14.5 0 0Z"/><path class="pv" d="M0 -8.7Q-9.8 -48.8 -13.1 -86.8M0 -8.7Q3.3 -54.3 1.6 -93.3M0 -8.7Q14.7 -45.6 16.4 -82.5"/></g></g><g transform="translate(-5.3 0) rotate(-62.1)"><g class="p" style="--a:-62.1;--t:1.22s"><path class="pf" fill="url(#pg1)" d="M0 0C-45.1 -14.9 -66.4 -60.3 -42.1 -88.1Q-26.2 -105 -12 -97.4Q1.6 -114.2 14.1 -98Q30.3 -110.3 40.6 -91.7C65.5 -64 48.2 -14.4 0 0Z"/><path class="pv" d="M0 -8.5Q-10 -47.5 -13.4 -84.5M0 -8.5Q3.3 -52.8 1.7 -90.9M0 -8.5Q15.1 -44.4 16.7 -80.3"/></g></g><g transform="translate(-3 0) rotate(-30.5)"><g class="p" style="--a:-30.5;--t:1.29s"><path class="pf" fill="url(#pg1)" d="M0 0C-47 -15.8 -63.4 -64.5 -41.5 -106.9Q-27.1 -126.7 -11.1 -112Q1.6 -127.2 13.8 -116.4Q30 -119.7 41.5 -95.9C65 -69.5 48.3 -17.1 0 0Z"/><path class="pv" d="M0 -9.4Q-9.8 -53 -13 -94.2M0 -9.4Q3.3 -58.9 1.6 -101.2M0 -9.4Q14.7 -49.4 16.3 -89.5"/></g></g><g transform="translate(0.1 0) rotate(1)"><g class="p" style="--a:1;--t:1.36s"><path class="pf" fill="url(#pg1)" d="M0 0C-44.7 -15 -63.4 -59.8 -40.1 -98.1Q-26.7 -107.9 -11.7 -104.9Q1.6 -114.8 14.5 -107.3Q30.8 -115 41.2 -91.9C64.9 -65.5 50 -14.5 0 0Z"/><path class="pv" d="M0 -8.6Q-10.2 -48.6 -13.5 -86.4M0 -8.6Q3.4 -54 1.7 -92.9M0 -8.6Q15.2 -45.4 16.9 -82.1"/></g></g><g transform="translate(2.9 0) rotate(28.4)"><g class="p" style="--a:28.4;--t:1.43s"><path class="pf" fill="url(#pg1)" d="M0 0C-46.3 -15.1 -62.7 -58.1 -41 -92.2Q-27.5 -115.6 -11.9 -99.2Q1.7 -116.3 13.3 -106Q29.9 -113.5 42.9 -90.4C63.8 -58.8 47.1 -14.1 0 0Z"/><path class="pv" d="M0 -8.5Q-9.9 -47.9 -13.2 -85.2M0 -8.5Q3.3 -53.2 1.7 -91.6M0 -8.5Q14.9 -44.7 16.6 -80.9"/></g></g><g transform="translate(5.3 0) rotate(62)"><g class="p" style="--a:62;--t:1.50s"><path class="pf" fill="url(#pg1)" d="M0 0C-45.3 -13.9 -60.5 -58.3 -39.3 -90.8Q-25.7 -112.9 -11.7 -93.5Q1.6 -110.2 13.8 -95.2Q30.1 -113.4 41.1 -90.1C61.2 -58 45.3 -14.3 0 0Z"/><path class="pv" d="M0 -8.4Q-9.9 -47.2 -13.2 -84M0 -8.4Q3.3 -52.5 1.7 -90.3M0 -8.4Q14.9 -44.1 16.5 -79.8"/></g></g><g transform="translate(6 0) rotate(95.1)"><g class="p" style="--a:95.1;--t:1.57s"><path class="pf" fill="url(#pg1)" d="M0 0C-48.4 -16.2 -61.2 -67.4 -38.6 -102.1Q-28.6 -124.3 -11.7 -104.4Q1.6 -118.8 14.4 -110.3Q29.6 -115.5 39.6 -103.1C67.6 -69.9 47.6 -16.8 0 0Z"/><path class="pv" d="M0 -9.2Q-9.8 -52 -13.1 -92.5M0 -9.2Q3.3 -57.8 1.6 -99.4M0 -9.2Q14.7 -48.6 16.4 -87.9"/></g></g></g><g class="ly-mid"><g transform="translate(-11.4 6) rotate(-71.9)"><g class="p" style="--a:-71.9;--t:1.35s"><path class="pf" fill="url(#pg2)" d="M0 0C-42 -12.3 -56.1 -52.7 -37 -84.1Q-26.5 -95.6 -11.2 -91.9Q1.6 -98.3 12.5 -85.8Q25.7 -91.9 38.7 -84.2C61.9 -54 43.5 -13.5 0 0Z"/><path class="pv" d="M0 -7.5Q-9.2 -42 -12.2 -74.7M0 -7.5Q3.1 -46.7 1.5 -80.3M0 -7.5Q13.7 -39.2 15.3 -71"/></g></g><g transform="translate(-7.3 6) rotate(-37.5)"><g class="p" style="--a:-37.5;--t:1.43s"><path class="pf" fill="url(#pg2)" d="M0 0C-46.7 -12.5 -62.7 -48.4 -41.7 -74.9Q-27.6 -94.5 -11.1 -79.8Q1.7 -95.4 13.2 -78.8Q27 -92.9 41.8 -71.5C65.3 -53.3 46 -11.9 0 0Z"/><path class="pv" d="M0 -6.9Q-9.7 -39.1 -12.9 -69.5M0 -6.9Q3.2 -43.4 1.6 -74.7M0 -6.9Q14.5 -36.5 16.1 -66"/></g></g><g transform="translate(-2.7 6) rotate(-12.9)"><g class="p" style="--a:-12.9;--t:1.51s"><path class="pf" fill="url(#pg2)" d="M0 0C-44.6 -13 -58.9 -55.8 -37.4 -84.1Q-25.8 -91 -10.2 -83Q1.5 -98.9 12.4 -86.1Q25.2 -97.9 37 -78.3C59.3 -55.6 41.8 -13.5 0 0Z"/><path class="pv" d="M0 -7.3Q-9 -41.2 -12 -73.2M0 -7.3Q3 -45.7 1.5 -78.7M0 -7.3Q13.6 -38.4 15.1 -69.5"/></g></g><g transform="translate(4.1 6) rotate(20.1)"><g class="p" style="--a:20.1;--t:1.59s"><path class="pf" fill="url(#pg2)" d="M0 0C-41.9 -12.7 -59.5 -49.6 -41.1 -76.9Q-26.1 -96.3 -11.2 -82.9Q1.6 -98 13.9 -82.4Q28 -90 38.6 -80.8C61.9 -53.2 45.8 -13.4 0 0Z"/><path class="pv" d="M0 -7.3Q-9.5 -41 -12.7 -72.8M0 -7.3Q3.2 -45.5 1.6 -78.3M0 -7.3Q14.3 -38.2 15.9 -69.2"/></g></g><g transform="translate(9.2 6) rotate(50)"><g class="p" style="--a:50;--t:1.67s"><path class="pf" fill="url(#pg2)" d="M0 0C-44.9 -13 -62.1 -52.7 -40 -83.8Q-27.1 -97.4 -11.8 -81.7Q1.6 -101.9 14.2 -82.2Q26.8 -91.6 38 -75.4C59.3 -53.5 46.4 -13.3 0 0Z"/><path class="pv" d="M0 -7.2Q-9.6 -40.7 -12.8 -72.3M0 -7.2Q3.2 -45.2 1.6 -77.8M0 -7.2Q14.4 -38 16 -68.7"/></g></g></g><g transform="translate(0 -16)"><g class="ctr"><ellipse rx="30" ry="27" fill="url(#pgc)"/><path class="pv" d="M-14 -6Q-4 -16 8 -8M-18 6Q-2 -4 16 4M-8 14Q4 8 14 14"/></g></g><g class="ly-inner"><g transform="translate(-4.4 -8) rotate(-47)"><g class="p" style="--a:-47;--t:1.75s"><path class="pf" fill="url(#pg3)" d="M0 0C-26.7 -7.5 -41 -28.7 -26.2 -44.5Q-16.4 -55.9 -7.2 -45.7Q1 -54.9 8.3 -46.9Q17 -53.7 23.4 -44.3C38.5 -28 27.3 -7.3 0 0Z"/><path class="pv" d="M0 -4.1Q-6 -23.1 -8 -41M0 -4.1Q2 -25.6 1 -44.1M0 -4.1Q9 -21.5 9.9 -38.9"/></g></g><g transform="translate(-2 -8) rotate(-19.1)"><g class="p" style="--a:-19.1;--t:1.82s"><path class="pf" fill="url(#pg3)" d="M0 0C-25.8 -8 -33.1 -30.5 -21 -49.2Q-14.3 -53.2 -6.2 -52.8Q0.9 -56.2 7.2 -54Q15.7 -56.5 21.2 -44.1C35.5 -31.1 23.6 -8 0 0Z"/><path class="pv" d="M0 -4.3Q-5.3 -24.3 -7.1 -43.3M0 -4.3Q1.8 -27 0.9 -46.5M0 -4.3Q8 -22.7 8.9 -41.1"/></g></g><g transform="translate(-0.3 -8) rotate(-2.5)"><g class="p" style="--a:-2.5;--t:1.89s"><path class="pf" fill="url(#pg3)" d="M0 0C-29.4 -7.3 -41 -31.8 -24.7 -48.8Q-17.5 -55.1 -6.7 -51.4Q1 -56.2 8.2 -49.5Q17 -54.9 24.6 -48.8C38.3 -31.9 27.1 -7.6 0 0Z"/><path class="pv" d="M0 -4.4Q-6 -24.8 -8.1 -44.1M0 -4.4Q2 -27.5 1 -47.4M0 -4.4Q9.1 -23.1 10.1 -41.9"/></g></g><g transform="translate(2 -8) rotate(19.1)"><g class="p" style="--a:19.1;--t:1.96s"><path class="pf" fill="url(#pg3)" d="M0 0C-26.5 -7.1 -34.5 -29 -24.2 -42Q-15.8 -51.2 -6.4 -48.5Q0.9 -53.7 8 -50.4Q15.8 -53.2 23.6 -43.8C35.5 -28.6 24.4 -6.7 0 0Z"/><path class="pv" d="M0 -4Q-5.5 -22.6 -7.4 -40.1M0 -4Q1.8 -25.1 0.9 -43.1M0 -4Q8.3 -21.1 9.2 -38.1"/></g></g><g transform="translate(4.2 -8) rotate(44.5)"><g class="p" style="--a:44.5;--t:2.03s"><path class="pf" fill="url(#pg3)" d="M0 0C-26.8 -6.7 -40.5 -30.6 -25.5 -43.3Q-16 -50.8 -7 -45.1Q1 -52.6 9 -50.8Q17.6 -50 26.4 -42.5C38.3 -27.6 27.6 -7.1 0 0Z"/><path class="pv" d="M0 -4Q-6 -22.8 -8 -40.5M0 -4Q2 -25.3 1 -43.5M0 -4Q9 -21.2 10 -38.4"/></g></g></g><g class="ly-front"><g transform="translate(-26.5 26.7) rotate(-49.6)"><g class="p" style="--a:-62;--t:1.55s"><path class="pf" fill="url(#pg4)" d="M0 0C-45.3 -9 -63.8 -37.8 -40.6 -54.8Q-27.7 -65.8 -12.2 -61.6Q1.8 -72 15 -65.6Q29.7 -65.9 45.5 -54.4C68.9 -39 45.5 -9.6 0 0Z"/><path class="pv" d="M0 -5.3Q-10.3 -29.7 -13.8 -52.8M0 -5.3Q3.4 -33 1.7 -56.8M0 -5.3Q15.5 -27.7 17.2 -50.2"/></g></g><g transform="translate(-15.3 28.9) rotate(-24.5)"><g class="p" style="--a:-30.6;--t:1.63s"><path class="pf" fill="url(#pg4)" d="M0 0C-52.4 -9.3 -70.6 -40.1 -47 -63.1Q-31 -71.9 -13.2 -65.7Q1.8 -71.6 14.5 -62.8Q31.1 -67.2 47 -59.9C71.5 -40.7 51.6 -9.7 0 0Z"/><path class="pv" d="M0 -5.5Q-10.8 -31.1 -14.4 -55.3M0 -5.5Q3.6 -34.6 1.8 -59.5M0 -5.5Q16.2 -29 18.1 -52.5"/></g></g><g transform="translate(-1.3 31.7) rotate(-2)"><g class="p" style="--a:-2.5;--t:1.71s"><path class="pf" fill="url(#pg4)" d="M0 0C-51.5 -8.7 -73.1 -34.1 -47.3 -53Q-28.8 -62.1 -13.2 -55.6Q1.9 -70.2 15.6 -58.1Q32.1 -64.7 47.5 -54.1C73 -34.2 49.3 -8.4 0 0Z"/><path class="pv" d="M0 -5Q-11 -27.9 -14.7 -49.6M0 -5Q3.7 -31 1.8 -53.3M0 -5Q16.6 -26.1 18.4 -47.1"/></g></g><g transform="translate(13.3 29.3) rotate(21.1)"><g class="p" style="--a:26.4;--t:1.79s"><path class="pf" fill="url(#pg4)" d="M0 0C-45.9 -9 -66 -40.2 -44.5 -61.1Q-28 -70.1 -12.1 -62.9Q1.7 -76.1 14.3 -68.3Q32.1 -65.3 43.3 -60.7C71.7 -39.2 47.4 -9.2 0 0Z"/><path class="pv" d="M0 -5.4Q-10.4 -30.6 -13.9 -54.4M0 -5.4Q3.5 -34 1.7 -58.4M0 -5.4Q15.7 -28.5 17.4 -51.6"/></g></g><g transform="translate(25 27) rotate(45.2)"><g class="p" style="--a:56.5;--t:1.87s"><path class="pf" fill="url(#pg4)" d="M0 0C-46.1 -9.8 -70.8 -38.6 -44.7 -61.3Q-29.7 -73.4 -11.7 -67.8Q1.7 -70.2 13.8 -66Q30 -69.3 41.2 -58.7C65.7 -42 45.3 -10 0 0Z"/><path class="pv" d="M0 -5.6Q-10.3 -31.3 -13.8 -55.7M0 -5.6Q3.4 -34.8 1.7 -59.8M0 -5.6Q15.5 -29.2 17.2 -52.9"/></g></g></g><g transform="translate(-4 40) rotate(-128)"><path class="lff" d="M0 0C8.4 -4.7 8.7 -18.2 0 -26C-8.7 -18.2 -8.4 -4.7 0 0Z"/></g><g transform="translate(4 40) rotate(128)"><path class="lff" d="M0 0C8.4 -4.7 8.7 -18.2 0 -26C-8.7 -18.2 -8.4 -4.7 0 0Z"/></g></g></g></g></g></svg>
-        <p class="eyebrow">Заявка собрана</p>
-        <h2>Спасибо, <em id="d-name"></em></h2>
+        <p class="cn-chip" data-preview hidden>Предпросмотр состояния</p>
+        <p class="eyebrow">Заявка отправлена</p>
+        <h2>Спасибо, что доверили мне <em>ваш особенный вечер</em></h2>
+        <p>Я лично свяжусь с вами, чтобы обсудить детали.</p>
         <p class="d-svc" id="d-svc"></p>
-        <p>Bree’s Table — концепт-проект, поэтому письмо никуда не ушло. В настоящем сервисе Бри уже искала бы ваш номер, чтобы позвонить.</p>
-        <div class="d-act"><button class="btn btn-line" type="button" id="d-again">Заполнить заново</button><a class="btn btn-wine" href="services.html">К услугам <svg class="arr" viewBox="0 0 22 9" aria-hidden="true"><path d="M0 4.5h20.5M17 1l3.5 3.5L17 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+        <p class="cn-sig">Бри</p>
+        <div class="d-act"><button class="btn btn-line" type="button" id="d-again">Новая заявка</button><a class="btn btn-wine" href="gallery.html">Смотреть галерею <svg class="arr" viewBox="0 0 22 9" aria-hidden="true"><path d="M0 4.5h20.5M17 1l3.5 3.5L17 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a></div>
+      </div>
+
+      <div class="cn-dd" id="cn-dd" hidden tabindex="-1">
+        <p class="eyebrow">Демо-режим</p>
+        <h2>Заявка собрана, <em>но не отправлена</em></h2>
+        <p>Сервис приёма заявок ещё не подключён, поэтому данные никуда не ушли и остались только в этом окне. Когда его подключат, гость увидит такое подтверждение:</p>
+        <blockquote class="cn-dd-q"><p>Спасибо, что доверили мне ваш особенный вечер. Я лично свяжусь с вами, чтобы обсудить детали.</p><footer>Бри</footer></blockquote>
+        <div class="d-act"><button class="btn btn-wine" type="button" id="dd-back"><svg class="arr arr-l" viewBox="0 0 22 9" aria-hidden="true"><path d="M22 4.5H1.5M5 1L1.5 4.5 5 8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg> Вернуться к форме</button><button class="btn btn-line" type="button" id="dd-clear">Очистить форму</button></div>
+      </div>
+    </div>
+
+    <div class="cn-side">
+      <div class="cn-next">
+        <p class="cn-k">Что будет после заявки</p>
+        <ol>
+          <li><span>01</span><div><b>Разговор</b><p>Я свяжусь с вами по телефону или почте, которые вы оставили, и расспрошу о поводе и гостях.</p></div></li>
+          <li><span>02</span><div><b>Идея вечера</b><p>Пришлю меню и набросок сервировки, и мы поправим их вместе.</p></div></li>
+          <li><span>03</span><div><b>Ваш вечер</b><p>Когда всё утверждено, команда берёт подготовку на себя, а вы приглашаете гостей.</p></div></li>
+        </ol>
+      </div>
+      <div class="cn-mock">
+        <p class="cn-k">Связаться напрямую <span class="cn-tag">макет</span></p>
+        <dl>
+          <div><dt>Телефон</dt><dd>+1 (203) 555‑0142</dd></div>
+          <div><dt>Email</dt><dd>hello@breestable.example</dd></div>
+          <div><dt>Часы</dt><dd>пн–сб, 10:00⁠–⁠19:00</dd></div>
+        </dl>
+        <p class="cn-mock-n">Контакты демонстрационные: номера 555‑01XX зарезервированы для вымышленных телефонов, а домен .example не существует.</p>
       </div>
     </div>
   </div>
